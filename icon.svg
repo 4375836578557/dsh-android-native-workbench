@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Android native app workbench">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#78a9ff"/>
+      <stop offset="0.55" stop-color="#3b7bff"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8f1ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <rect x="19" y="9" width="26" height="46" rx="7" fill="#123263" opacity="0.25"/>
+  <rect x="17" y="7" width="26" height="46" rx="7" fill="#f7fbff"/>
+  <rect x="20" y="13" width="20" height="29" rx="3" fill="url(#screen)"/>
+  <rect x="24" y="18" width="12" height="3" rx="1.5" fill="#3b7bff"/>
+  <rect x="24" y="24" width="7" height="3" rx="1.5" fill="#8bb3ff"/>
+  <rect x="24" y="29" width="9" height="3" rx="1.5" fill="#b7cdf5"/>
+  <circle cx="30" cy="47" r="2" fill="#9db8e6"/>
+  <path d="M20 10h20" stroke="#c9dcff" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="47" cy="44" r="10" fill="#fff"/>
+  <path d="M43 44.2l2.7 2.7 5-5.4" fill="none" stroke="#2f6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

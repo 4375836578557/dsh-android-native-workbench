@@ -1,0 +1,56 @@
+{
+  "name": "@local/android-native-workbench",
+  "version": "2.1.0",
+  "description": "安卓原生应用工作台：左侧项目管理、中间虚拟机预览、右侧七步原生构建卡片流；项目资料保存在当前 DSH 工作区。",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "android",
+    "workbench",
+    "apk"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "host/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OWNER/dsh-android-native-workbench.git"
+  },
+  "homepage": "https://github.com/OWNER/dsh-android-native-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/OWNER/dsh-android-native-workbench/issues"
+  }
+}

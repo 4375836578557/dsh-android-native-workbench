@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Android native app workbench",
+    "description": "Projects on the left, an Android virtual-device preview in the middle, and a seven-step native build card flow on the right; project files live in the current DSH workspace.",
+    "detail": "docs/DETAIL.md"
+  },
+  "entry": "Android native app workbench"
+}

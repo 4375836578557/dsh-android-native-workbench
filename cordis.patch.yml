@@ -1,0 +1,3 @@
+- insert:
+    - id: android-native-workbench-host
+      name: '@local/android-native-workbench'
