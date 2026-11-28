@@ -1,13 +1,13 @@
 # 安卓原生应用工作台（DeepSeek Harness 插件）
 
-给 DeepSeek Harness（DSH）用的安卓原生应用工作台：左侧管理应用项目，中间是安卓虚拟机预览，右侧是七步原生构建卡片流。模型用同作者的 [安卓 Java 工具链](https://github.com/OWNER/dsh-android-java-toolchain) 完成 `aapt → javac → dx → 打包 → 签名 → 对齐`，工作台只按真实文件检查进度。
+给 DeepSeek Harness（DSH）用的安卓原生应用工作台：左侧管理应用项目，中间是安卓虚拟机预览，右侧是七步原生构建卡片流。模型用同作者的 [安卓 Java 工具链](https://github.com/4375836578557/dsh-android-java-toolchain) 完成 `aapt → javac → dx → 打包 → 签名 → 对齐`，工作台只按真实文件检查进度。
 
 ## 安装
 
 在 DSH 的「插件 → 添加插件」里输入：
 
 ```
-github:OWNER/dsh-android-native-workbench
+github:4375836578557/dsh-android-native-workbench
 ```
 
 启用后，从侧边栏左下的「安卓原生应用工作台」打开。**建议同时安装「安卓 Java 工具链」**，否则步骤 3–7 的构建命令没有执行者。

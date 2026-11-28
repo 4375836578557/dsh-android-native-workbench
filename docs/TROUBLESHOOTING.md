@@ -61,7 +61,7 @@ setx DSH_ANDROID_NATIVE_WORKSPACE "D:\android-work"
 
 工作台**只负责界面、进度和调度**，真正的 aapt/javac/dx/签名由「安卓 Java 工具链」插件提供。
 
-1. 安装并启用 [安卓 Java 工具链](https://github.com/OWNER/dsh-android-java-toolchain)。
+1. 安装并启用 [安卓 Java 工具链](https://github.com/4375836578557/dsh-android-java-toolchain)。
 2. 让模型执行一次自检：对 AI 说「检查安卓工具链」——它会调用 `android_toolchain_status` 并报出缺哪个工具。
 3. 如果工具链自检不通过，按工具链仓库的 `docs/TROUBLESHOOTING.md` 处理。
 
