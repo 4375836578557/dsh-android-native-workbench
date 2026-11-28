@@ -24,6 +24,20 @@ github:OWNER/dsh-android-native-workbench
 
 插件不注册、不改名任何工作区。绑定顺序：`DSH_ANDROID_NATIVE_WORKSPACE` 环境变量 → 作者机器上的 `D:\新建文件夹`（存在时）→ DSH 宿主的工作目录；然后匹配 DSH 已有工作区列表里的同一路径。找不到时会提示先在侧边栏打开一个工作区。
 
+## 遇到问题
+
+**先看自检接口**：在浏览器打开 `http://你的DSH地址/x-android-native-workbench/doctor`，返回 JSON 里的 `checks` 会指出工作区没绑定、目录不存在、不可写等具体原因。
+
+| 症状 | 先做什么 |
+| --- | --- |
+| 侧边栏没有入口 | 设置 → 插件 → 启用；`Ctrl+F5` 强刷；不行就重启 DSH |
+| 打开是空白 / 无法连接服务 | 插件页「重试」→ 重启 DSH |
+| 没有项目 / 项目在别的目录 | 打开诊断接口看 `workspace`；在侧边栏打开目标工作区，或设 `DSH_ANDROID_NATIVE_WORKSPACE` |
+| 步骤 3–7 不走 / 找不到工具 | 没装「安卓 Java 工具链」，装上并让模型「检查安卓工具链」 |
+| 出包报错 | 对照 [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) 的报错表 |
+
+完整排查步骤：[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)
+
 ## 边界
 
 - 只支持 Windows（依赖工具链插件里的 Windows x64 二进制）。

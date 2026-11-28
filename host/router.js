@@ -23,6 +23,7 @@ import {
   safeFileName, requireWorkspace, workspacePath,
 } from './store.js';
 import { resetBuild, scanFlow, signedApkFile } from './flow.js';
+import { diagnose } from './doctor.js';
 
 const ROUTE = '/x-android-native-workbench';
 const MAX_JSON = 4 * 1024 * 1024;
@@ -77,6 +78,12 @@ async function handle(req, res) {
     : ROUTE + (target.startsWith('/') ? target : '/' + target);
 
   try {
+    /* Self-diagnosis must answer even when no Workspace is bound. */
+    if (req.method === 'GET' && pathname === ROUTE + '/doctor') {
+      sendJson(res, 200, diagnose());
+      return;
+    }
+
     if (req.method === 'GET' && pathname === ROUTE + '/config') {
       sendJson(res, 200, {
         ok: true,
